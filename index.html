@@ -15,6 +15,31 @@
   <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <main class="mail-page">
     <section class="story">
+
+<style>
+.mobile-owl {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .story::before {
+        display: none !important;
+    }
+
+    .mobile-owl {
+        display: block !important;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #b79254;
+        margin-bottom: 20px;
+    }
+}
+</style>
+
+<img src="owl-post.png"
+     class="mobile-owl"
+     alt="Magical owl and castle">
       <p class="eyebrow">THE OWL POST</p>
       <h1>Magic travels<br>by letter<span>.</span></h1>
       <p>Send a little enchantment to Ghada, from wherever in the world you are.</p>
