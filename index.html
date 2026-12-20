@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10181e">
+  <title>Ghada's Magical World • Owl Post</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="config.js"></script>
+  <script defer src="send.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ϟ</span> GHADA'S MAGICAL WORLD</a><a class="inbox-link" href="inbox.html">Private owl post ↗</a></header>
+  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <main class="mail-page">
+    <section class="story">
+      <p class="eyebrow">THE OWL POST</p>
+      <h1>Magic travels<br>by letter<span>.</span></h1>
+      <p>Send a little enchantment to Ghada, from wherever in the world you are.</p>
+      <img id="portrait" class="portrait" alt="Harry Potter" hidden>
+    </section>
+    <section class="station" aria-labelledby="stationTitle">
+      <div class="parchment">
+        <div class="rule"><span>✦</span></div>
+        <h2 id="stationTitle">A letter for Ghada</h2>
+        <p class="subheading">A little magic, sealed with love.</p>
+        <button class="envelope-trigger" id="openLetter" type="button" aria-expanded="false" aria-controls="letterForm">
+          <span class="envelope" aria-hidden="true"><span class="fold"></span><span class="wax">ϟ</span></span>
+          <span class="open-label">Break the seal <span>✧</span></span>
+        </button>
+        <form id="letterForm" hidden>
+          <label for="sender">From</label>
+          <input id="sender" maxlength="80" autocomplete="name" placeholder="Your name" required>
+          <label for="message">Dear Ghada,</label>
+          <textarea id="message" rows="5" maxlength="2000" placeholder="Write your magical message..." required></textarea>
+          <button class="primary" id="send" type="submit">Send by owl <span>✦</span></button>
+        </form>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div class="rule bottom"><span>✦</span></div>
+      </div>
+      <p class="caption">Your letter can be read by Ghada and the site creator.</p>
+    </section>
+  </main>
+</body>
+</html>
